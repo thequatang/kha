@@ -94,14 +94,7 @@ function typeWriter() {
     setTimeout(typeWriter, 50); // tốc độ chạy (50ms)
   }
 }
-var tvImages = [
-  "TV/ab1.jpg",
-  "TV/ab2.jpg",
-  "TV/ab3.jpg",
-  "TV/ab4.jpg",
-  "TV/ab5.jpg",
-  "TV/ab6.jpg",
-];
+var tvImages = ["TV/ab1.jpg", "TV/ab2.jpg", "TV/ab3.jpg"];
 
 var tvIndex = 0;
 function showTV() {
